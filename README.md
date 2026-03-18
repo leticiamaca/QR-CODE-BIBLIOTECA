@@ -4,7 +4,7 @@
 
 Este projeto consiste em uma **biblioteca de aulas acessadas por QR Code**, utilizando **Realidade Aumentada (AR)** como meio de visualização do conteúdo.
 
-<div><img src="./imgReadmeQRCODE.png"></div><br>
+<div><img src="./imgReadmeQRCODE.jpeg"></div><br>
 
 O usuário escaneia um QR Code através de um aplicativo mobile e tem acesso a uma aula exibida em **realidade aumentada**, apresentada em uma **caixa de texto simples**, permitindo a leitura direta e intuitiva do conteúdo.
 
